@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.image-container {
+    position: relative;
+    font-size: 12px;
+}
+.image1 img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.dialogue-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60%;
+}
+.dialogue-text {
+    font-size: 3em;
+    background-color: rgb(241, 217, 149);
+    border: 2px solid #f8f2f2;
+    border-radius: 30px;
+    padding: 12px 16px;
+    text-align: center;
+    font-style: italic;
+}
+.play-button {
+    font-size: 3em;
+    font-weight: bold;
+    display: block;
+    width: 150px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 60px;
+    padding: 12px 16px;
+    text-align: center;
+    color: black;
+    text-decoration: none;
+    border: 1px solid gold;
+}
+.play-button:hover {
+    border: 3px solid rgb(187, 145, 47); 
+}
+.choices-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 80%;
+    margin: 16px auto;
+}
+.choice-link {
+    font-size: 3em;
+    font-weight: bold;
+    display: block;
+    width: 50%px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 60px;
+    padding: 12px 16px;
+    text-align: center;
+    color: black;
+    text-decoration: none;
+    border: 1px solid gold;
+}
+.choice-link.backbtn {
+    font-size: 1em;
+    padding: 4px 8px;
+    border-radius: 30px;
+    width: 80px;
+    margin: 40px 0 0 0;
+}
+.choice-link:hover {
+    border: 3px solid rgb(187, 145, 47);
+}
+.outfit-image {
+    display: block;
+    margin: 0 auto;
+    max-height: 500px;
+    width : auto;
+}
+#scene-3-box {
+    background-color: rgb(231, 6, 6);
+    border-radius: 60px;
+    padding: 12px 16px;
+    position: ;
+    top: 40px;
+    left: 60px;
+
+a:hover {
+    color: #ff0000;
+    text-decoration: underline;
+}
